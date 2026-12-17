@@ -8,10 +8,10 @@
 -->
 
 <p align="center">
-  <img src="assets/hero.svg" alt="Ajay Yadav: Educational Researcher, CS Curriculum PK-12, AI Education Trainer, EdTech and FinTech Project Manager, Kathmandu, Nepal" width="100%">
+  <img src="assets/hero.svg" alt="Ajay Yadav: Educational Researcher" width="100%">
 </p>
 
-<p align="center"><b>🟢 Open to teacher training, curriculum research &amp; EdTech collaboration</b></p>
+<p align="center"><b>🟢 Research &amp; EdTech collaboration</b></p>
 
 <p align="center">
   <a href="mailto:ajayyadav.mit@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL_ME-22c55e?style=for-the-badge&logo=gmail&logoColor=0d1117"></a>
@@ -22,13 +22,13 @@
 
 ---
 
-## 👋 About me
+## 👋 About me 
 
 I research and design **Computer Science curriculum for PK–12**, manage **EdTech  projects**, and train educators to use **AI responsibly in the classroom**.
 
-- 🎓 **Research focus:** CS curriculum design, standards alignment, assessment and teacher professional development
-- 🤖 **AI education:** trained: school teachers, faculty and government education teams
-- 💼 **Project management:** EdTech products, from idea and roadmap to delivery
+- 📚 **Research Focus:** Computer Science curriculum design, Assessment and Teacher Professional Development
+- ⭐️ **AI Education:** Training: school teachers, Faculty and Educators 
+- 💼 **Project management:** EdTech Products, from Idea to Roadmap & Delivery
 
 ---
 
@@ -54,6 +54,9 @@ I research and design **Computer Science curriculum for PK–12**, manage **EdTe
 | **Word Game Github Action** | A game that teaches spelling and vocabulary (A\_\_LE → APPLE)| [ Application](https://ajayyadavmit.github.io/Game_word/) • [Code](https://github.com/ajayyadavmit/Game_word) |
 | **Word Game Firebase** | A game that teaches spelling and vocabulary (A\_\_LE → APPLE)| [ Application](https://ajayyadavmit.github.io/wordgame_db_firebase/) • [Code](https://github.com/ajayyadavmit/wordgame_db_firebase) |
 | **Math AI** | A game that teaches concepts of Mathematics & AI| [ Application](https://ajayyadavmit.github.io/game_math_ai/) • [Code](https://github.com/ajayyadavmit/game_math_ai) |
+| **Bike Race** | Bike Racing Game| [ Application](https://github.com/ajayyadavmit/bike_race/releases/download/1.0/BikeRacing.dmg/) • [Code](https://github.com/ajayyadavmit/bike_race) |
+| **Sketch Draw** | Trace and Draw Game| [ Application](https://ajayyadavmit.github.io/draw/) • [Code](https://github.com/ajayyadavmit/draw) |
+| **Snake & Ladder Game** | Play Game| [ Application](https://ajayyadavmit.github.io/snake_ladder_game/) • [Code](https://github.com/ajayyadavmit/snake_ladder_game) |
 | **AI for Educators Course** | A 5-day training plan for AI Education: Teachers/ Educators | [Course Plan](https://docs.google.com/document/d/1hFWWpTdiLl0I6488-Io5Xhbe-THFQqa_Q-1L9PG1naU/edit?tab=t.drv2du50ql1e#heading=h.wwtplhu706ca) |
 
 ---
@@ -76,6 +79,6 @@ I research and design **Computer Science curriculum for PK–12**, manage **EdTe
 
 <p align="center">
   <a href="mailto:ajayyadav.mit@gmail.com">
-    <img src="assets/cta.svg" alt="Let's build better CS and AI learning together. Get in touch." width="100%">
+    <img src="assets/cta.svg" alt="CS and AI learning together" width="100%">
   </a>
 </p>
